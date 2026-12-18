@@ -1,0 +1,32 @@
+# -------------------------------------------------------------------------- #
+#
+# Copyright (C) 2026  Altera Corporation. All rights reserved.
+# Your use of Altera Corporation's design tools, logic functions
+# and other software and tools, any partner logic
+# functions, any output files from any of the foregoing
+# (including device programming or simulation files), and any
+# associated documentation or information ("Material") are expressly subject
+# to the terms and conditions of the applicable license you have with Altera.  
+# No part of the Material may be used, copied, reproduced, modified, published,
+# uploaded, posted, transmitted, distributed, or disclosed in any way without
+# a valid Altera license.
+# 
+# No license under any patent, copyright, trade secret or other intellectual
+# property right is granted to or conferred upon you by disclosure or delivery of
+# the Material, either expressly, by implication, inducement, estoppel or
+# Otherwise.
+#
+# -------------------------------------------------------------------------- #
+#
+# Quartus Prime
+# Version 27.1.0 Internal Build 28 12/08/2026 SC Pro Edition
+# Date created = 18:22:22  December 17, 2026
+#
+# -------------------------------------------------------------------------- #
+
+QUARTUS_VERSION = "27.1"
+DATE = "18:22:22  December 17, 2026"
+
+# Revisions
+
+PROJECT_REVISION = "project1"
